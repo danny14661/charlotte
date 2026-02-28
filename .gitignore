@@ -1,0 +1,27 @@
+## Properties
+!.gitkeep
+
+## Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+## Visual Studio
+.vs/
+.vscode/
+*.DotSettings
+
+## User-specific files
+*.user
+*.userosscache
+*.sln.iml
+
+## Files built by Visual Studio
+*.sln.vsidx
+*.bak
+
+## Environment
+.env
+.env.local
